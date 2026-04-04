@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm stelios 👋
 
-<!--
-**steliosg0007/steliosg0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 1st-year Computer Science student currently exploring systems administration, containerization, and the Internet of Things. 
 
-Here are some ideas to get you started:
+### 🛠️ What I'm working on right now:
+**The Home Lab:** Managing a Raspberry Pi 5 server running Raspberry Pi OS, Docker, and Portainer. 
+**Self-Hosting:** Running local instances of Home Assistant, Pi-hole, and Jellyfin.
+**Hardware:** Tinkering with Arduino and ESP32 microcontrollers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Tools:
+* **Languages:** C/C++ (Arduino/university), studying assembly and python 
+* **Infrastructure:** Docker, Linux, Git
+* **Game Dev:** Unity 
+
+📫 **How to reach me:** stesofvik@gmail.com
